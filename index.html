@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cameron Miller — data analytics and business intelligence portfolio. SQL, Python, PostgreSQL, Power BI and reliable data pipelines.">
+<meta name="theme-color" content="#172b30"><title>Cameron Miller — Data Analytics & BI</title>
+<link rel="stylesheet" href="style.css"><meta property="og:title" content="Cameron Miller | Data Analytics & BI">
+<meta property="og:description" content="From source data to decisions. Explore my analytics engineering projects.">
+</head>
+<body>
+<header class="top"><div class="nav-wrap">
+<a class="brand" href="#home" aria-label="Cameron Miller home"><span class="mark">CM<span>.</span></span><span>Cameron Miller<small>DATA & INTELLIGENCE</small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav" type="button">Menu</button>
+<nav id="nav" aria-label="Primary navigation"><a href="#work">Work</a><a href="#engineering">Approach</a><a href="#about">About</a><a href="#skills">Skills</a></nav>
+<a class="btn nav-cta" href="card/">Digital card</a>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<div class="availability"><span></span> Open to data analytics & BI opportunities</div>
+<p class="eyebrow">Cameron Miller / Houston, TX</p>
+<h1>From raw data<br>to <em>real insight.</em></h1>
+<p class="intro">I build data pipelines, SQL models and business intelligence reports that transform complex information into reliable, actionable decisions.</p>
+<p class="subintro">B.S. Cybersecurity & Information Assurance · Focused on data analytics, with a foundation for data engineering.</p>
+<div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn secondary" href="card/">Connect with me</a></div>
+<div class="hero-social" aria-label="Professional profiles"><a href="https://www.linkedin.com/in/cameronmiller1738" target="_blank" rel="noopener noreferrer">LinkedIn</a><span aria-hidden="true">·</span><a href="https://github.com/Ceva1738" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+</div>
+<div class="hero-evidence">
+<div class="visual-head"><span>FEATURED PROJECT</span><span class="pill">Completed</span></div>
+<h2>Product Intelligence</h2><p>Historical product catalog · End-to-end ETL & BI</p>
+<a href="#work" class="image-preview"><img src="assets/dashboard.png" alt="Cameron Miller's actual Power BI executive overview report tracking historical product catalog metrics" width="1705" height="1087"></a>
+<div class="visual-foot"><span>Python</span><span>PostgreSQL</span><span>Power BI</span><span>GitHub Actions</span></div>
+</div></div></section>
+<section class="evidence-band" aria-label="Featured project at a glance"><div class="wrap metrics">
+<div><strong>223 <span>→</span> 191</strong><p>Raw to validated records</p></div><div><strong>14.35%</strong><p>Exact duplicate records removed</p></div><div><strong>6</strong><p>Reusable SQL analytics views</p></div><div><strong>37</strong><p>Automated tests in suite</p></div>
+</div></section>
+<section id="work" class="section wrap">
+<div class="section-head"><div><p class="eyebrow">Selected work</p><h2>Evidence, not just claims.</h2></div><p>Real projects that demonstrate how I approach data quality, reporting, and business questions.</p></div>
+<article class="feature">
+<div class="feature-left"><div class="project-top"><span class="status done">Completed</span><span>Independent portfolio project</span></div><h3>PepsiCo Product Intelligence</h3><p>Built a reproducible ETL pipeline for a publicly available historical catalog, loaded a layered PostgreSQL database, and developed a four-page interactive Power BI report.</p>
+<div class="tag-list"><span>Python / Pandas</span><span>SQL</span><span>PostgreSQL</span><span>Power BI / DAX</span><span>pytest</span><span>CI</span></div>
+<div class="actions"><a class="btn primary dark" href="assets/report.pdf" target="_blank" rel="noopener">View Power BI report</a><a class="btn outline" href="https://github.com/Ceva1738/data-analytics" target="_blank" rel="noopener">Repository (private)</a></div>
+<details><summary>Project case study</summary><div class="case-copy"><h4>Challenge</h4><p>Transform an inconsistent historical catalog into a reliable basis for category, region, and lifecycle analysis.</p><h4>Solution</h4><p>Normalize text and schema, validate rows, deduplicate exact records, and load raw and staging tables within a PostgreSQL transaction. Publish six analytics views to Power BI and reconcile counts before commit.</p><h4>Findings</h4><p>Snacks account for 46.60% of catalog records, Sports Drink has 7 of 11 records marked discontinued, and North America represents 68.06% of catalog records.</p><h4>Limitations</h4><p>This is historical catalog coverage, not market share, official company data, or current operating performance. The CI workflow is configured; remote execution is not claimed as verified.</p></div></details>
+</div><div class="feature-right"><a href="assets/report.pdf" target="_blank" rel="noopener" class="report-preview"><img src="assets/dashboard.png" alt="Executive overview from the actual Power BI report" width="1705" height="1087"></a><p class="note">Actual report preview · Public historical dataset, not official PepsiCo data.</p><div class="report-pages"><span>Executive overview</span><span>Category analysis</span><span>Regional analysis</span><span>Product lifecycle</span></div></div>
+</article>
+<div class="project-grid">
+<article class="small-project"><div class="project-top"><span class="status progress">In progress</span><span>Financial analytics</span></div>
+<div class="mini-visual finance" aria-hidden="true"><div class="data-label"><span>REVENUE</span><span>COGS</span><span>MARGIN</span></div><div class="finance-formula"><div>Revenue − Cost</div><span>=</span><strong>Gross profit</strong></div><div class="micro-grid"><span></span><span></span><span></span><span></span><span></span></div></div>
+<h3>Financial Performance & Margin Analysis</h3><p>Exploring a mock financial dataset to establish the right analytical grain, margin logic, dimensional model and reporting requirements.</p><div class="tag-list"><span>SQL</span><span>Power BI</span><span>Data modeling</span></div><p class="project-stage">Current phase: dataset exploration</p></article>
+
+</div></section>
+<section id="engineering" class="engineering section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Behind the dashboard</p><h2>Reliable data by design.</h2></div><p>A closer look at the engineering decisions behind my completed product catalog project.</p></div>
+<div class="pipeline"><div role="tablist" aria-label="Pipeline stages" class="pipeline-tabs">
+<button role="tab" id="tab-source" aria-controls="stage-panel" aria-selected="true" data-stage="0"><small>Source</small><strong>CSV</strong><span>223 records</span></button>
+<button role="tab" id="tab-transform" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-stage="1"><small>Transform</small><strong>Python</strong><span>191 clean rows</span></button>
+<button role="tab" id="tab-store" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-stage="2"><small>Load</small><strong>PostgreSQL</strong><span>3 schemas</span></button>
+<button role="tab" id="tab-model" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-stage="3"><small>Model</small><strong>SQL views</strong><span>6 views</span></button>
+<button role="tab" id="tab-report" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-stage="4"><small>Visualize</small><strong>Power BI</strong><span>4 report pages</span></button>
+</div><div role="tabpanel" id="stage-panel" aria-labelledby="tab-source" tabindex="0"><p class="eyebrow" id="stage-label">Data ingestion</p><h3 id="stage-title">Start with source fidelity.</h3><p id="stage-description">The project begins with a public historical product catalog of 223 rows. The raw schema preserves unmodified source records and creates a measurable baseline for reconciliation.</p><span id="stage-proof">Evidence: raw input retained separately from the validated staging data.</span></div></div>
+<div class="quality"><div><h3>Data quality first</h3><p>Exact duplicate removal, column normalization, status and year validation, and source-to-target reconciliation.</p></div><div><h3>Repeatable refresh</h3><p>Transactional loading, advisory locking, rollback support, and rotating pipeline logs.</p></div><div><h3>Maintainable delivery</h3><p>37-test suite, a technical runbook, a data dictionary, and GitHub Actions CI configuration.</p></div></div>
+</div></section>
+<section class="section wrap about" id="about"><div class="section-head"><div><p class="eyebrow">About me</p><h2>A technical foundation.<br>A business mindset.</h2></div></div>
+<div class="about-grid"><div class="bio"><p>I’m Cameron Miller, a Houston-based technology professional transitioning into data analytics and business intelligence. My background combines cybersecurity, technical problem-solving, and frontline business operations.</p><p>I'm interested in building analytics that people can actually trust and use. My next step is a data analyst, BI analyst, or BI developer role, with the long-term goal of developing into data engineering and AI engineering.</p><div class="education"><span class="edu-mark">WGU</span><div><strong>B.S. Cybersecurity & Information Assurance</strong><span>Western Governors University · July 2025</span></div></div></div>
+<div class="experience"><h3>Professional experience</h3><div class="job"><span>2026 – Present</span><h4>PepsiCo</h4><p>Merchandiser · Retail operations</p></div><div class="job"><span>2026</span><h4>Invenio</h4><p>Cybersecurity Engineer · Contract</p></div><div class="job"><span>2021 – 2025</span><h4>Best Buy</h4><p>Geek Squad, Product Flow & Asset Protection roles</p></div></div></div>
+</section>
+<section id="skills" class="skills section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Toolkit</p><h2>What I bring.</h2></div><p>Practical analytics skills built on a security-conscious technology background.</p></div>
+<div class="skill-grid"><article><h3>Analytics & BI</h3><p>SQL · Power BI · DAX · Dashboard design · Business reporting · Data exploration</p></article><article><h3>Data engineering</h3><p>Python · Pandas · PostgreSQL · SQLAlchemy · ETL · Data validation · Git · pytest</p></article><article><h3>Security & infrastructure</h3><p>Linux · SIEM · IAM · Vulnerability management · NIST frameworks · IT operations</p></article></div>
+<div class="certs"><h3>Certifications</h3><p>CompTIA A+, Network+, Security+, CySA+, PenTest+, Project+ · ISC2 SSCP · ITIL 4 Foundation · LPI Linux Essentials</p></div></div></section>
+<section class="connect"><div class="wrap connect-inner"><div><p class="eyebrow">Let's connect</p><h2>Looking for my next<br>data opportunity.</h2><p>Houston area · Hybrid, onsite or remote</p></div><div class="actions"><a class="btn primary" href="card/">Open digital business card</a><a class="btn secondary" href="https://www.linkedin.com/in/cameronmiller1738" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn secondary" href="https://github.com/Ceva1738" target="_blank" rel="noopener">GitHub profile</a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#home"><span class="mark">CM<span>.</span></span><span>Cameron Miller<small>DATA & INTELLIGENCE</small></span></a><span>Independent portfolio · Houston, Texas</span><a href="card/">Digital business card</a></div></footer>
+<script src="app.js"></script>
+</body></html>
