@@ -1,7 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Cameron Miller — data analytics and business intelligence portfolio. SQL, Python, PostgreSQL, Power BI and reliable data pipelines.">
 <meta name="theme-color" content="#172b30"><title>Cameron Miller — Data Analytics & BI</title>
 <link rel="stylesheet" href="style.css"><meta property="og:title" content="Cameron Miller | Data Analytics & BI">
@@ -39,9 +42,9 @@
 <article class="feature">
 <div class="feature-left"><div class="project-top"><span class="status done">Completed</span><span>Independent portfolio project</span></div><h3>PepsiCo Product Intelligence</h3><p>Built a reproducible ETL pipeline for a publicly available historical catalog, loaded a layered PostgreSQL database, and developed a four-page interactive Power BI report.</p>
 <div class="tag-list"><span>Python / Pandas</span><span>SQL</span><span>PostgreSQL</span><span>Power BI / DAX</span><span>pytest</span><span>CI</span></div>
-<div class="actions"><a class="btn primary dark" href="assets/report.pdf" target="_blank" rel="noopener">View Power BI report</a><a class="btn outline" href="https://github.com/Ceva1738/pepsico-product-intelligence" target="_blank" rel="noopener noreferrer">View source code</a></div>
+<div class="actions"><a class="btn primary dark" href="assets/report.pdf" target="_blank" rel="noopener noreferrer">View Power BI report</a><a class="btn outline" href="https://github.com/Ceva1738/pepsico-product-intelligence" target="_blank" rel="noopener noreferrer">View source code</a></div>
 <details><summary>Project case study</summary><div class="case-copy"><h4>Challenge</h4><p>Transform an inconsistent historical catalog into a reliable basis for category, region, and lifecycle analysis.</p><h4>Solution</h4><p>Normalize text and schema, validate rows, deduplicate exact records, and load raw and staging tables within a PostgreSQL transaction. Publish six analytics views to Power BI and reconcile counts before commit.</p><h4>Findings</h4><p>Snacks account for 46.60% of catalog records, Sports Drink has 7 of 11 records marked discontinued, and North America represents 68.06% of catalog records.</p><h4>Limitations</h4><p>This is historical catalog coverage, not market share, official company data, or current operating performance. The CI workflow is configured; remote execution is not claimed as verified.</p></div></details>
-</div><div class="feature-right"><a href="assets/report.pdf" target="_blank" rel="noopener" class="report-preview"><img src="assets/dashboard.png" alt="Executive overview from the actual Power BI report" width="1705" height="1087"></a><p class="note">Actual report preview · Public historical dataset, not official PepsiCo data.</p><div class="report-pages"><span>Executive overview</span><span>Category analysis</span><span>Regional analysis</span><span>Product lifecycle</span></div></div>
+</div><div class="feature-right"><a href="assets/report.pdf" target="_blank" rel="noopener noreferrer" class="report-preview"><img src="assets/dashboard.png" alt="Executive overview from the actual Power BI report" width="1705" height="1087"></a><p class="note">Actual report preview · Public historical dataset, not official PepsiCo data.</p><div class="report-pages"><span>Executive overview</span><span>Category analysis</span><span>Regional analysis</span><span>Product lifecycle</span></div></div>
 </article>
 <div class="project-grid">
 <article class="small-project"><div class="project-top"><span class="status progress">In progress</span><span>Financial analytics</span></div>
@@ -66,7 +69,7 @@
 <section id="skills" class="skills section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Toolkit</p><h2>What I bring.</h2></div><p>Practical analytics skills built on a security-conscious technology background.</p></div>
 <div class="skill-grid"><article><h3>Analytics & BI</h3><p>SQL · Power BI · DAX · Dashboard design · Business reporting · Data exploration</p></article><article><h3>Data engineering</h3><p>Python · Pandas · PostgreSQL · SQLAlchemy · ETL · Data validation · Git · pytest</p></article><article><h3>Security & infrastructure</h3><p>Linux · SIEM · IAM · Vulnerability management · NIST frameworks · IT operations</p></article></div>
 <div class="certs"><h3>Certifications</h3><p>CompTIA A+, Network+, Security+, CySA+, PenTest+, Project+ · ISC2 SSCP · ITIL 4 Foundation · LPI Linux Essentials</p></div></div></section>
-<section class="connect"><div class="wrap connect-inner"><div><p class="eyebrow">Let's connect</p><h2>Looking for my next<br>data opportunity.</h2><p>Houston area · Hybrid, onsite or remote</p></div><div class="actions"><a class="btn primary" href="card/">Open digital business card</a><a class="btn secondary" href="https://www.linkedin.com/in/cameronmiller1738" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn secondary" href="https://github.com/Ceva1738" target="_blank" rel="noopener">GitHub profile</a></div></div></section>
+<section class="connect"><div class="wrap connect-inner"><div><p class="eyebrow">Let's connect</p><h2>Looking for my next<br>data opportunity.</h2><p>Houston area · Hybrid, onsite or remote</p></div><div class="actions"><a class="btn primary" href="card/">Open digital business card</a><a class="btn secondary" href="https://www.linkedin.com/in/cameronmiller1738" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn secondary" href="https://github.com/Ceva1738" target="_blank" rel="noopener noreferrer">GitHub profile</a></div></div></section>
 </main>
 <footer><div class="wrap footer-inner"><a class="brand" href="#home"><span class="mark">CM<span>.</span></span><span>Cameron Miller<small>DATA & INTELLIGENCE</small></span></a><span>Independent portfolio · Houston, Texas</span><a href="card/">Digital business card</a></div></footer>
 <script src="app.js"></script>
